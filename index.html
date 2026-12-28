@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mafia.pizza</title>
+<link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&display=swap" rel="stylesheet">
+<style>
+  html, body { height: 100%; margin: 0; }
+  body { display: grid; place-items: center; background: #fff; }
+  h1 { width: min(96vw, 1000px); margin: 0; }
+  svg { display: block; width: 100%; height: auto; }
+  text { font: 700 140px "Comic Sans MS", "Comic Sans", "Comic Neue", cursive; }
+</style>
+</head>
+<body>
+<h1>
+  <svg viewBox="0 0 1000 420" role="img" aria-label="mafia.pizza">
+    <defs>
+      <path id="arco" d="M60 320 Q500 60 940 320"/>
+      <linearGradient id="arcobaleno" gradientUnits="userSpaceOnUse" x1="60" x2="940" y1="0" y2="0">
+        <stop offset="0" stop-color="#e6007e"/>
+        <stop offset=".25" stop-color="#ff2a00"/>
+        <stop offset=".5" stop-color="#ffd400"/>
+        <stop offset=".75" stop-color="#00b140"/>
+        <stop offset="1" stop-color="#0066ff"/>
+      </linearGradient>
+      <text id="scritta" text-anchor="middle">
+        <textPath href="#arco" startOffset="50%" textLength="840" lengthAdjust="spacingAndGlyphs">mafia.pizza</textPath>
+      </text>
+    </defs>
+
+    <!-- ombra 3D in stile WordArt -->
+    <g fill="#3b1a78">
+      <use href="#scritta" x="14" y="14"/>
+      <use href="#scritta" x="12" y="12"/>
+      <use href="#scritta" x="10" y="10"/>
+      <use href="#scritta" x="8" y="8"/>
+      <use href="#scritta" x="6" y="6"/>
+      <use href="#scritta" x="4" y="4"/>
+      <use href="#scritta" x="2" y="2"/>
+    </g>
+    <use href="#scritta" fill="url(#arcobaleno)" stroke="#1a0b3d" stroke-width="2"/>
+  </svg>
+</h1>
+</body>
+</html>
